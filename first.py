@@ -3,4 +3,4 @@ b = 'i am learning mlops'
 
 c = 'something'
 
-d = 'a'
+d = 'ab'
